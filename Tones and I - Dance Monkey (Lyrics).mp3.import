@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dfxeunxjlasd4"
+path="res://.godot/imported/Tones and I - Dance Monkey (Lyrics).mp3-0411f196d9defdb566a111a2d5f45308.mp3str"
+
+[deps]
+
+source_file="res://Tones and I - Dance Monkey (Lyrics).mp3"
+dest_files=["res://.godot/imported/Tones and I - Dance Monkey (Lyrics).mp3-0411f196d9defdb566a111a2d5f45308.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
